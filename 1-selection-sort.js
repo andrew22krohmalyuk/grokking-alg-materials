@@ -14,6 +14,7 @@ const findSmallest = (arr) => {
 }
 
 
+// o(n^2) time complexity
 const selectionSort = (arr) => {
   const newArr = [];
   const tempArr = arr.slice();
